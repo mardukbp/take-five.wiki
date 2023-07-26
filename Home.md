@@ -1,1 +1,29 @@
-Welcome to the take-five wiki!
+## Model plural name
+
+```python
+class Person(models.Model):
+    ...
+
+    class Meta:
+        verbose_name_plural = "people"
+```
+
+## Abstract model
+
+```python
+class Person(models.Model):
+    ...
+
+    class Meta:
+        abstract = True
+
+class Woman(Person):
+   ...
+```
+
+## Auto-generate app/admin.py
+
+```bash
+# requires django-extensions
+python manage.py admin_generator app > app/admin.py
+```
