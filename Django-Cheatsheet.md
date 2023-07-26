@@ -21,7 +21,7 @@ class Woman(Person):
    ...
 ```
 
-Auto-generate app/admin.py
+## Auto-generate app/admin.py
 
 ```bash
 # requires django-extensions
