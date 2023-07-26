@@ -20,3 +20,10 @@ class Person(models.Model):
 class Woman(Person):
    ...
 ```
+
+Auto-generate app/admin.py
+
+```bash
+# requires django-extensions
+python manage.py admin_generator app > app/admin.py
+```
