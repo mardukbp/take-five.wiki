@@ -16,4 +16,7 @@ class Person(models.Model):
 
     class Meta:
         abstract = True
+
+class Woman(Person):
+   ...
 ```
