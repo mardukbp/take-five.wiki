@@ -1,4 +1,4 @@
-## Custom plural name for model
+## Model plural name
 
 ```python
 class Person(models.Model):
