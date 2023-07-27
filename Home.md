@@ -37,3 +37,11 @@ from django.utils.safestring import mark_safe
 
 mark_safe('<b>Hello</b>')
 ```
+
+## Get the Base URL of the Django project
+
+```python
+from django.urls import get_script_prefix
+
+get_script_prefix()
+```
