@@ -29,3 +29,11 @@ class Woman(Person):
 # requires django-extensions
 python manage.py admin_generator app > app/admin.py
 ```
+
+## Display HTML without escaping
+
+```python
+from django.utils.safestring import mark_safe
+
+mark_safe('<b>Hello</b>')
+```
