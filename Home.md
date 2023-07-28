@@ -45,3 +45,9 @@ from django.urls import get_script_prefix
 
 get_script_prefix()
 ```
+
+## Set the label of the empty choice in a dropdown/combobox (--------)
+
+```python
+field = forms.ModelChoiceField(queryset=..., empty_label="Choose a value")
+````
