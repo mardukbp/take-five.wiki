@@ -51,3 +51,17 @@ get_script_prefix()
 ```python
 field = forms.ModelChoiceField(queryset=..., empty_label="Choose a value")
 ````
+
+## Disable Add, Delete or Change actions for a specific model
+
+```python
+class MyModelAdmin(admin.ModelAdmin):
+     def has_add_permission(self, request, obj=None):
+        return False
+
+     def has_delete_permission(self, request, obj=None):
+        return False
+
+     def has_change_permission(self, request, obj=None):
+        return False
+```
