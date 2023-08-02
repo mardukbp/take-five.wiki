@@ -65,3 +65,21 @@ class MyModelAdmin(admin.ModelAdmin):
      def has_change_permission(self, request, obj=None):
         return False
 ```
+
+## Define the model through which two models are related
+
+```python
+class Person(models.Model):
+    name = models.CharField(max_length=255)
+    hobbies = models.ManyToManyField(Hobby, through='PersonHobby')
+
+    def __str__(self):
+        return self.name
+
+class PersonHobby(models.Model):
+    person = models.ForeignKey(Person, on_delete=models.CASCADE)
+    hobby = models.ForeignKey(Hobby, on_delete=models.CASCADE)
+
+    def __str__(self):
+        return f'The {self.hobby} of {self.person}'
+```
